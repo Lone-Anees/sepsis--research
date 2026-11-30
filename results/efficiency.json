@@ -1,0 +1,25 @@
+{
+ "train_hours": 1.7535250513421166,
+ "calibrators_fit_s": 8.443562507629395,
+ "n_cal": 119528,
+ "match_s": 0.29971742630004883,
+ "n_unl": 113863,
+ "apply_ms": 3.932476043701172,
+ "n_test": 113451,
+ "med_secs": {
+  "gbm_cw": 30.9,
+  "gbm_erm": 26.4,
+  "gbm_focal": 64.5,
+  "gbm_la": 24.4,
+  "gbm_ros": 61.3,
+  "gbm_rus": 6.8,
+  "gbm_smote": 89.2,
+  "mlp_cw": 11.4,
+  "mlp_erm": 12.4,
+  "mlp_focal": 15.0,
+  "mlp_la": 12.1,
+  "mlp_ros": 10.8,
+  "mlp_rus": 4.9,
+  "mlp_smote": 14.5
+ }
+}

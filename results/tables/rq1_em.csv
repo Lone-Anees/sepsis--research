@@ -1,0 +1,9 @@
+model,setting,pi_true,pi_known,pi_em,em_collapsed_frac,em_rel_err
+gbm,external,0.0179,0.018,0.2562,0.5,11.8277
+gbm,external_q0.03,0.0076,0.0076,0.2245,0.5,29.5454
+gbm,external_q0.15,0.0353,0.0358,0.2916,0.4,8.018
+gbm,internal,0.0179,0.018,0.0273,0.0143,0.9935
+mlp,external,0.0179,0.018,0.196,0.2143,9.1456
+mlp,external_q0.03,0.0076,0.0076,0.1639,0.4,21.489
+mlp,external_q0.15,0.0353,0.0358,0.2612,0.0286,6.5005
+mlp,internal,0.0179,0.018,0.0267,0.0,0.8918

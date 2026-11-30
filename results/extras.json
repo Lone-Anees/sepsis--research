@@ -1,0 +1,111 @@
+{
+ "sample_stay": {
+  "pid": "p000141",
+  "hours": 61,
+  "first_positive_hour": 51
+ },
+ "confusion_gbm_erm_BtoA_s0": {
+  "Platt (source)": [
+   [
+    100771,
+    13499
+   ],
+   [
+    1636,
+    931
+   ]
+  ],
+  "PDC-M (label-free)": [
+   [
+    102551,
+    11719
+   ],
+   [
+    1711,
+    856
+   ]
+  ],
+  "Target refit (labelled)": [
+   [
+    106052,
+    8218
+   ],
+   [
+    1890,
+    677
+   ]
+  ]
+ },
+ "examples_gbm_erm_BtoA_s0": {
+  "Septic stay, detected in time": {
+   "pid": "p004200",
+   "hours": 39,
+   "max_pdcm": 0.07795156223566525,
+   "max_platt": 0.09706973316750273
+  },
+  "Septic stay, missed": {
+   "pid": "p020601",
+   "hours": 31,
+   "max_pdcm": 0.03849870171324951,
+   "max_platt": 0.0412787845332872
+  },
+  "Non-septic stay, false alarm": {
+   "pid": "p011998",
+   "hours": 56,
+   "max_pdcm": 0.08043805185495394,
+   "max_platt": 0.10158069392856935
+  }
+ },
+ "learning_curves": {
+  "A": {
+   "gbm_best_iter": 100,
+   "gbm_val_auc": 0.8074879702229888,
+   "mlp_epochs": 10,
+   "mlp_best_val_auc": 0.8013855957120064,
+   "mlp_best_epoch": 7
+  },
+  "B": {
+   "gbm_best_iter": 77,
+   "gbm_val_auc": 0.8619183266284938,
+   "mlp_epochs": 6,
+   "mlp_best_val_auc": 0.8352866622955809,
+   "mlp_best_epoch": 3
+  }
+ },
+ "explain": {
+  "hospital_auroc_all": 0.9999568758081502,
+  "hospital_auroc_negative_hours": 0.9999556666879669,
+  "hospital_group_share": {
+   "6-h vital-sign trends": 0.0207,
+   "Demographics / admission": 0.0395,
+   "Last observed values": 0.0653,
+   "Time since last measurement": 0.8744
+  },
+  "hospital_top10": {
+   "HCO3_since": 0.6685,
+   "DBP_since": 0.0926,
+   "BaseExcess_since": 0.0555,
+   "Calcium_since": 0.0255,
+   "Age": 0.0225,
+   "MAP_since": 0.0219,
+   "EtCO2": 0.0174,
+   "Calcium": 0.0115,
+   "HospAdmTime": 0.0107,
+   "Glucose": 0.0086
+  },
+  "sepsis_group_share": {
+   "A": {
+    "6-h vital-sign trends": 0.2341,
+    "Demographics / admission": 0.0853,
+    "Last observed values": 0.42,
+    "Time since last measurement": 0.2606
+   },
+   "B": {
+    "6-h vital-sign trends": 0.2322,
+    "Demographics / admission": 0.093,
+    "Last observed values": 0.4123,
+    "Time since last measurement": 0.2625
+   }
+  }
+ }
+}

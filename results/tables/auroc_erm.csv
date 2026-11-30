@@ -1,0 +1,9 @@
+model,setting,A,B
+gbm,external,0.753,0.727
+gbm,external_q0.03,0.755,0.755
+gbm,external_q0.15,0.725,0.711
+gbm,internal,0.807,0.84
+mlp,external,0.744,0.697
+mlp,external_q0.03,0.745,0.721
+mlp,external_q0.15,0.72,0.683
+mlp,internal,0.795,0.817

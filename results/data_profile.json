@@ -1,0 +1,28 @@
+{
+ "A": {
+  "patients": 20336.0,
+  "septic_patients": 1790.0,
+  "patient_prev": 0.08802124311565697,
+  "hours": 790215.0,
+  "hour_prev": 0.02168523756192935,
+  "median_stay_h": 39.0,
+  "age_median": 64.66999816894531,
+  "male": 0.5819236636161804,
+  "lactate_measured": 0.3567079845358542,
+  "etco2_any": 0.0,
+  "fio2": 0.5782995766974811
+ },
+ "B": {
+  "patients": 20000.0,
+  "septic_patients": 1142.0,
+  "patient_prev": 0.0571,
+  "hours": 761995.0,
+  "hour_prev": 0.014147074455869133,
+  "median_stay_h": 38.0,
+  "age_median": 62.0,
+  "male": 0.5365999937057495,
+  "lactate_measured": 0.2374779362069305,
+  "etco2_any": 0.17135676743285716,
+  "fio2": 0.2897656808771711
+ }
+}
